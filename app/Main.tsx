@@ -1,7 +1,8 @@
+import CommercialWorkGrid from '@/components/CommercialWorkGrid'
 import IdentityHero from '@/components/IdentityHero'
 import Link from '@/components/Link'
 import ProjectArtwork from '@/components/ProjectArtwork'
-import { commercialWork, work } from '@/data/portfolio'
+import { work } from '@/data/portfolio'
 const roles = [
   [
     '2025 — 2026',
@@ -62,13 +63,7 @@ export default function Home({ posts }) {
             Built for people. Engineered to last.
           </p>
         </div>
-        <div className="mb-6 flex flex-wrap gap-x-5 gap-y-2" aria-label="Commercial project links">
-          {commercialWork.map((project) => (
-            <Link className="underlined-link" href={`/projects#${project.id}`} key={project.id}>
-              {project.name} ↗
-            </Link>
-          ))}
-        </div>
+        <CommercialWorkGrid />
         <div className="work-grid">
           {work.map((project) => (
             <article key={project.id} className="work-card">
