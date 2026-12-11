@@ -32,7 +32,7 @@ export default function ProjectArtwork({ kind }: { kind: string }) {
           <div className="vision-art">
             <div className="art-orb" />
             <div className="selection-box">
-              <span>OBJECT · 98.4%</span>
+              <span>ANNOTATION</span>
               <i />
               <i />
               <i />
@@ -51,13 +51,13 @@ export default function ProjectArtwork({ kind }: { kind: string }) {
             <h4>A clearer day ahead.</h4>
             <div className="care-stats">
               <span>
-                24<small>Appointments</small>
+                Care<small>Appointments</small>
               </span>
               <span>
-                08<small>In review</small>
+                Review<small>Referrals</small>
               </span>
               <span>
-                96%<small>Completion</small>
+                Plan<small>Follow-up</small>
               </span>
             </div>
             <div className="art-chart">
