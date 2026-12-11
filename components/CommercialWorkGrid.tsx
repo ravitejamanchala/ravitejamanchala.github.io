@@ -1,5 +1,4 @@
 import Image from 'next/image'
-import Link from '@/components/Link'
 import { commercialWork } from '@/data/portfolio'
 
 const visuals: Record<string, { mark: string; icon: string; logo?: string; logoWidth?: number }> = {
@@ -48,7 +47,7 @@ export default function CommercialWorkGrid() {
           const visual = visuals[project.id]
           return (
             <li key={project.id}>
-              <Link
+              <a
                 href={`/projects#${project.id}`}
                 className="group flex h-full flex-col rounded-2xl border border-neutral-300 p-5 transition-colors hover:border-neutral-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 dark:border-neutral-700 dark:hover:border-neutral-400"
               >
@@ -94,7 +93,7 @@ export default function CommercialWorkGrid() {
                 >
                   View project ↗
                 </span>
-              </Link>
+              </a>
             </li>
           )
         })}
