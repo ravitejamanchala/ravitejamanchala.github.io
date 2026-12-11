@@ -15,7 +15,8 @@ export default function Projects() {
         Selected <em>work.</em>
       </h1>
       <p className="page-intro">
-        Commercial systems I helped deliver, followed by independent projects and other engineering work.
+        Commercial systems I helped deliver, followed by independent projects and other engineering
+        work.
       </p>
       <section aria-labelledby="commercial-work" className="mb-12">
         <h2 id="commercial-work" className="mb-5 text-2xl font-semibold">
@@ -24,7 +25,7 @@ export default function Projects() {
         <div className="grid gap-4 md:grid-cols-2">
           {commercialWork.map((project) => (
             <article
-              className="scroll-mt-24 rounded-2xl border border-current/20 p-5 sm:p-6"
+              className="border-current/20 scroll-mt-24 rounded-2xl border p-5 sm:p-6"
               id={project.id}
               key={project.id}
             >
